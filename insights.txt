@@ -1,0 +1,14 @@
+1.Customer Profile: 
+Most shoppers are 35–57 years old, indicating a strong middle-aged customer base.
+
+2.Top Categories: 
+Technology drives high revenue due to premium pricing, while Clothing/Cosmetics drive high sales volume.
+
+3.Payment Behavior: 
+Cash is the most used payment method, showing a preference for quick, simple transactions.
+
+4.Mall Performance:
+Mall of Istanbul has the highest number of transactions, suggesting maximum footfall.
+
+5.Revenue Pattern:
+Typical order value falls around ₹600–₹700, but high-ticket tech products occasionally push invoices above ₹20,000.
